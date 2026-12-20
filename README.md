@@ -1,15 +1,26 @@
 # Industrial Automation Projects
 
-Siemens PLC ve Factory I/O üzerinde geliştirilen öğrenci projeleri.
+**Emir Karaca** · Electrical and Electronics Engineering Student
 
-## Projeler
+Siemens PLC, TIA Portal ve Factory I/O ile geliştirdiğim endüstriyel otomasyon ve güç sistemleri çalışmaları.
 
-### Akıllı yük atma
-Gerilim ve frekans eşikleri, yük öncelikleri ve alarm mantığı üzerine TIA Portal çalışması. Geliştirme aşamasındadır.
+## Teknik projeler
 
-### Ayırma istasyonu
-Siemens PLC ve Factory I/O ile ayırma istasyonu çalışması.
+| Proje | Teknolojiler | Durum |
+| --- | --- | --- |
+| [PLC Tabanlı Akıllı Yük Atma Sistemi](projects/smart-load-shedding/) | TIA Portal, S7-PLCSIM | Geliştirme aşamasında |
+| [PLC Tabanlı Renk Algılama ve Ayırma Sistemi](projects/color-sorting-station/) | S7-1200, TIA Portal, Factory I/O | Proje arşivi mevcut |
 
-## Kullanım
+Her proje sayfasında amaç, kontrol akışı, önerilen test senaryoları ve arşivi açma adımları bulunur.
 
-Arşivleri çıkarıp TIA Portal V15.1 ile açın. Factory I/O sahnesini ayrı açarak PLC sürücüsü ve I/O eşlemesini kontrol edin. Simülasyonlar aktarım sırasında yeniden çalıştırılmamıştır.
+## Dosyalar
+
+[Proje arşivleri](projects/) TIA Portal proje dosyalarını içerir. Ayırma istasyonu arşivinde Factory I/O sahnesi de bulunur.
+
+## LinkedIn
+
+[Proje açıklamaları ve beceriler](LINKEDIN.md) LinkedIn profilindeki Projeler bölümüne eklemek için hazırlanmıştır.
+
+## Doğrulama
+
+Arşivler aktarım ve belgelendirme sırasında yeniden simüle edilmemiştir. Proje sayfalarındaki test senaryoları öneri niteliğindedir.
